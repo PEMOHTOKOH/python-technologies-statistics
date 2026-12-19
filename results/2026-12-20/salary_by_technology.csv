@@ -1,0 +1,27 @@
+technology,median,count
+RabbitMQ,5000.0,3.0
+AI coding assistants,4000.0,3.0
+RAG,4000.0,3.0
+CI/CD,3700.0,6.0
+Docker,3400.0,9.0
+Terraform,3400.0,3.0
+FastAPI,3125.0,6.0
+Django,3025.0,4.0
+OOP,2825.0,6.0
+SQLAlchemy,2250.0,3.0
+LLM,2250.0,7.0
+SQL,2150.0,8.0
+Redis,2125.0,4.0
+Artificial Intelligence,2050.0,9.0
+Flask,2050.0,3.0
+REST,2050.0,7.0
+AWS,2050.0,5.0
+Azure,2050.0,3.0
+Python,2025.0,16.0
+JavaScript,2025.0,4.0
+PostgreSQL,2000.0,7.0
+TypeScript,2000.0,3.0
+AI agents,2000.0,3.0
+Git,2000.0,12.0
+Linux,1500.0,7.0
+Design patterns,1130.0,3.0

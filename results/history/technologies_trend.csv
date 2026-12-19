@@ -1,0 +1,77 @@
+technology,2026-12-20,change_pp
+Python,94.5,0.0
+Artificial Intelligence,59.3,0.0
+Git,48.4,0.0
+CI/CD,44.0,0.0
+Docker,41.8,0.0
+PostgreSQL,36.3,0.0
+REST,34.1,0.0
+FastAPI,34.1,0.0
+AWS,31.9,0.0
+SQL,31.9,0.0
+LLM,27.5,0.0
+Linux,26.4,0.0
+React,25.3,0.0
+TypeScript,24.2,0.0
+AI coding assistants,24.2,0.0
+Redis,19.8,0.0
+Django,18.7,0.0
+AI agents,18.7,0.0
+Pytest,17.6,0.0
+Azure,17.6,0.0
+JavaScript,16.5,0.0
+Kubernetes,15.4,0.0
+OOP,15.4,0.0
+asyncio,14.3,0.0
+Agile/Scrum,14.3,0.0
+Flask,13.2,0.0
+OpenAI,12.1,0.0
+GCP,12.1,0.0
+Design patterns,11.0,0.0
+RAG,11.0,0.0
+Terraform,9.9,0.0
+RabbitMQ,9.9,0.0
+SQLAlchemy,9.9,0.0
+Algorithms,9.9,0.0
+LangChain,8.8,0.0
+Microservices,8.8,0.0
+CSS,8.8,0.0
+HTML,7.7,0.0
+MongoDB,7.7,0.0
+GitHub Actions,7.7,0.0
+LangGraph,7.7,0.0
+Java,7.7,0.0
+NoSQL,7.7,0.0
+C++,6.6,0.0
+Kafka,6.6,0.0
+Pydantic,6.6,0.0
+Spark,6.6,0.0
+Unit testing,6.6,0.0
+NumPy,6.6,0.0
+Machine Learning,6.6,0.0
+Celery,5.5,0.0
+Playwright,5.5,0.0
+Jira,5.5,0.0
+GitLab CI,4.4,0.0
+Selenium,4.4,0.0
+SOLID,4.4,0.0
+Pandas,4.4,0.0
+WebSockets,4.4,0.0
+MySQL,4.4,0.0
+DRF,3.3,0.0
+aiohttp,3.3,0.0
+GraphQL,3.3,0.0
+Rust,3.3,0.0
+Computer Vision,3.3,0.0
+Angular,2.2,0.0
+Bash,2.2,0.0
+gRPC,2.2,0.0
+Elasticsearch,2.2,0.0
+Go,1.1,0.0
+Snowflake,1.1,0.0
+Vue,1.1,0.0
+Airflow,1.1,0.0
+PyTorch,1.1,0.0
+TensorFlow,1.1,0.0
+scikit-learn,1.1,0.0
+NLP,1.1,0.0
