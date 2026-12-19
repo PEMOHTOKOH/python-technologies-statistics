@@ -1,0 +1,8 @@
+.venv/
+venv/
+.idea/
+__pycache__/
+*.pyc
+.pytest_cache/
+# downloaded vacancy descriptions (re-creatable, can be big)
+data/cache/
